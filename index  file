@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SoulMate | Private & Secure Companion</title>
+    <meta name="description" content="SoulMate Companion — private, verified companions for positive conversations. Strict privacy & booking policy." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="" crossorigin="anonymous" />
+    <style>
+        .main-gradient { background: linear-gradient(135deg, #1e293b 0%, #4338ca 100%); }
+        .step-card { border-left: 4px solid #4f46e5; }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-gray-800">
+    <header class="main-gradient text-white py-14 px-6 text-center shadow-2xl" role="banner">
+        <h1 class="text-5xl font-black mb-4 tracking-tight">SoulMate Companion</h1>
+        <p class="text-lg opacity-90 max-w-2xl mx-auto italic">"Your privacy is our priority. Professional companions for positive conversations."</p>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-6 -mt-10" role="main">
+        <section class="bg-white rounded-3xl shadow-xl p-8 mb-10 border-2 border-indigo-100" aria-labelledby="policy-heading">
+            <h2 id="policy-heading" class="text-2xl font-bold text-indigo-900 mb-6 flex items-center">
+                <i class="fas fa-user-lock mr-3" aria-hidden="true"></i>
+                <span>Strict Privacy & Booking Policy</span>
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="step-card bg-indigo-50 p-4 rounded-r-xl" aria-hidden="false">
+                    <span class="font-bold text-indigo-600 text-sm">STEP 1</span>
+                    <p class="text-sm text-gray-700 font-medium mt-1">Submit your ID Card for Gender Verification.</p>
+                </div>
+                <div class="step-card bg-indigo-50 p-4 rounded-r-xl">
+                    <span class="font-bold text-indigo-600 text-sm">STEP 2</span>
+                    <p class="text-sm text-gray-700 font-medium mt-1">Complete payment via G-Pay/PhonePe QR Code.</p>
+                </div>
+                <div class="step-card bg-green-50 p-4 rounded-r-xl border-green-500">
+                    <span class="font-bold text-green-600 text-sm">STEP 3</span>
+                    <p class="text-sm text-gray-700 font-medium mt-1">Only AFTER full payment, contact details are shared with both parties.</p>
+                </div>
+            </div>
+
+            <p class="mt-6 text-xs text-red-500 font-bold uppercase text-center" role="note">No payment = No meeting. No exceptions.</p>
+        </section>
+
+        <div class="grid lg:grid-cols-2 gap-10">
+            <div class="bg-white p-8 rounded-3xl shadow-xl border border-gray-100" aria-labelledby="hire-heading">
+                <h3 id="hire-heading" class="text-2xl font-black text-indigo-600 mb-4 uppercase">Hire a Friend</h3>
+                <div class="flex items-baseline mb-6">
+                    <span class="text-5xl font-bold text-gray-800">₹500</span>
+                    <span class="text-xl text-gray-400 ml-2">/hr</span>
+                </div>
+                <ul class="space-y-4 mb-8 text-gray-600 font-medium" aria-label="Hire benefits">
+                    <li><i class="fas fa-check-circle text-green-500 mr-2" aria-hidden="true"></i> Verified Companions only</li>
+                    <li><i class="fas fa-check-circle text-green-500 mr-2" aria-hidden="true"></i> 100% Negative-Free Zone</li>
+                    <li><i class="fas fa-check-circle text-green-500 mr-2" aria-hidden="true"></i> Safe Public Outings</li>
+                </ul>
+                <button onclick="sendWA('Customer')" class="w-full bg-indigo-600 text-white py-5 rounded-2xl font-bold text-xl hover:bg-indigo-
